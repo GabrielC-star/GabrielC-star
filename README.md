@@ -48,9 +48,11 @@ Ici, je partage mes projets, mes expérimentations et ce que j’apprends au pas
 
 ### Projet à découvrir
 
-#### [⚖️ Chatbot juridique — IA conversationnelle](https://github.com/GabrielC-star/ChatBot)
+#### [⚖️ Chatbot juridique — RAG](https://github.com/GabrielC-star/ChatBot)
 
-Un projet de **chatbot dédié aux questions juridiques**, qui associe une interface conversationnelle en **React**, une API en **Python avec FastAPI** et des modèles de langage.
+Un **chatbot juridique basé sur une approche RAG (Retrieval-Augmented Generation)** : il recherche les passages pertinents dans un corpus de documents juridiques, puis les transmet à un modèle de langage pour générer une réponse à partir de ce contexte.
+
+L’application associe une interface conversationnelle en **React**, une API en **Python avec FastAPI** et des modèles de langage intégrés avec **LangChain** et **Groq**.
 
 Ce projet m’a permis de travailler sur l’intégration d’une IA dans une application web, la communication entre le frontend et le backend et la connexion à une base de données **MongoDB**.
 
