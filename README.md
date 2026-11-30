@@ -28,11 +28,11 @@ Du développement web au deep learning, j’apprends en construisant des projets
 
 ### À propos
 
-Étudiant à l’**EPF**, j’ai travaillé avec **Angular**, **React** et **TypeScript** pour le développement web, ainsi qu’avec **Java et Spring Boot** et **Kotlin**. J’ai également fait du **deep learning** et développé un projet de reconnaissance faciale en **Python avec OpenCV**.
+Moi, c’est Gabriel, étudiant à l’**EPF**. J’aime partir d’un « et si on essayait ça ? » et finir avec une appli qui tourne. Entre les deux : quelques onglets de documentation et un bug qui avait visiblement d’autres projets.
 
-J’ai aussi utilisé **Docker** pour la conteneurisation et **Microsoft Azure** en **cloud computing**.
+Je touche au **web**, au **backend** et à l’**IA**. J’ai même créé un **chatbot juridique** : mes bugs ont désormais le droit de garder le silence. ⚖️
 
-J’aime comprendre le fonctionnement des outils, expérimenter et transformer mes apprentissages en applications concrètes. Je partage ici mes projets et les technologies que je découvre au fil de mon parcours.
+Ici, je partage mes projets, mes expérimentations et ce que j’apprends au passage. Et avec **Docker**, je travaille à faire évoluer le célèbre « ça marche sur ma machine » vers « ça marche sur la tienne aussi ». 🐳
 
 ### Technologies et domaines explorés
 
